@@ -1,0 +1,897 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prince Kumar | Computer Science Engineering Student & Full Stack Developer</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Portfolio of Prince Kumar - Computer Science Engineering Student, Full Stack Developer, Flask Developer, and Problem Solver from Bihar, India.">
+    <meta name="keywords" content="Prince Kumar, Portfolio, CSE Student, Web Developer, Flask, Python, Frontend Developer, Katihar Engineering College">
+    <meta name="author" content="Prince Kumar">
+    
+    <!-- Open Graph / Social Media -->
+    <meta property="og:title" content="Prince Kumar | CSE Engineer & Full Stack Developer">
+    <meta property="og:description" content="Computer Science Engineering Student | Full Stack Developer | Flask Developer | Problem Solver">
+    <meta property="og:type" content="website">
+    
+    <!-- Favicon & Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Poppins:wght@300;400;500;600;700;800&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Icons (Lucide / FontAwesome CDN) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- CSS Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Cyber Preloader -->
+    <div id="preloader">
+        <div class="loader-content">
+            <div class="cyber-spinner">
+                <div class="spinner-ring ring-1"></div>
+                <div class="spinner-ring ring-2"></div>
+                <div class="spinner-ring ring-3"></div>
+                <div class="loader-logo">&lt;PK /&gt;</div>
+            </div>
+            <div class="loading-text">SYSTEM INITIALIZING<span class="dots">...</span></div>
+            <div class="progress-bar-container">
+                <div class="progress-bar" id="loader-progress"></div>
+            </div>
+            <div class="progress-percent" id="loader-percent">0%</div>
+        </div>
+    </div>
+
+    <!-- Neon Glow Custom Cursor -->
+    <div class="cursor-dot" id="cursor-dot"></div>
+    <div class="cursor-outline" id="cursor-outline"></div>
+
+    <!-- Particle Canvas Background -->
+    <canvas id="particles-canvas"></canvas>
+    <div class="grid-background"></div>
+
+    <!-- Navigation Header -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-bracket">&lt;</span>Prince<span class="logo-dot">.</span>Kumar<span class="logo-bracket"> /&gt;</span>
+            </a>
+
+            <nav class="nav-links" id="nav-links">
+                <a href="#hero" class="nav-item active"><i class="fas fa-home"></i> Home</a>
+                <a href="#about" class="nav-item"><i class="fas fa-user"></i> About</a>
+                <a href="#skills" class="nav-item"><i class="fas fa-code"></i> Skills</a>
+                <a href="#projects" class="nav-item"><i class="fas fa-laptop-code"></i> Projects</a>
+                <a href="#education" class="nav-item"><i class="fas fa-graduation-cap"></i> Education</a>
+                <a href="#certificates" class="nav-item"><i class="fas fa-certificate"></i> Credentials</a>
+                <a href="#contact" class="nav-item"><i class="fas fa-envelope"></i> Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="sound-toggle-btn" id="sound-toggle" title="Toggle UI Sound FX">
+                    <i class="fas fa-volume-up"></i>
+                </button>
+                <a href="#contact" class="btn btn-outline-cyan nav-cta">Let's Connect</a>
+                <button class="hamburger-menu" id="hamburger-menu" aria-label="Toggle Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Wrapper -->
+    <main>
+
+        <!-- HERO SECTION -->
+        <section id="hero" class="hero-section">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="hero-badge">
+                        <span class="pulse-indicator"></span> Available for Projects & Internships
+                    </div>
+                    
+                    <h1 class="hero-name">
+                        Hi, I'm <span class="gradient-text">Prince Kumar</span>
+                    </h1>
+                    
+                    <h2 class="hero-subtitle">
+                        I am a <span class="typing-text" id="typing-text"></span><span class="cursor-blink">|</span>
+                    </h2>
+                    
+                    <p class="hero-description">
+                        Passionate about creating modern web applications, solving real-world problems, and continuously learning new technologies. Computer Science Engineering Student focused on Python, Flask, and Full Stack Architecture.
+                    </p>
+
+                    <div class="hero-actions">
+                        <button class="btn btn-primary" id="open-resume-btn">
+                            <i class="fas fa-file-arrow-down"></i> Resume / CV
+                        </button>
+                        <a href="https://github.com/Er-Princegit" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                            <i class="fab fa-github"></i> GitHub Profile
+                        </a>
+                        <a href="#contact" class="btn btn-outline">
+                            <i class="fas fa-paper-plane"></i> Contact Me
+                        </a>
+                    </div>
+
+                    <div class="hero-quick-info">
+                        <div class="quick-info-item">
+                            <i class="fas fa-university"></i>
+                            <span>Katihar Engineering College</span>
+                        </div>
+                        <div class="quick-info-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Bihar, India</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="avatar-card-wrapper tilt-card" data-tilt>
+                        <div class="avatar-glow"></div>
+                        <div class="avatar-card">
+                            <img src="assets/images/avatar.png" alt="Prince Kumar Avatar" class="avatar-img">
+                            <div class="avatar-overlay">
+                                <div class="badge-chip chip-1"><i class="fab fa-python"></i> Python & Flask</div>
+                                <div class="badge-chip chip-2"><i class="fas fa-laptop-code"></i> Full Stack</div>
+                                <div class="badge-chip chip-3"><i class="fas fa-graduation-cap"></i> CSE 2024-28</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <a href="#about" class="scroll-indicator" aria-label="Scroll Down">
+                <div class="mouse-icon">
+                    <div class="wheel"></div>
+                </div>
+                <span>Scroll Down</span>
+                <i class="fas fa-chevron-down scroll-arrow"></i>
+            </a>
+        </section>
+
+        <!-- STATISTICS BAR -->
+        <section class="stats-section">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-icon"><i class="fas fa-project-diagram"></i></div>
+                        <div class="stat-number" data-target="10">0</div>
+                        <div class="stat-label">Projects Completed</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon"><i class="fas fa-cubes"></i></div>
+                        <div class="stat-number" data-target="12">0</div>
+                        <div class="stat-label">Technologies Known</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon"><i class="fab fa-github-alt"></i></div>
+                        <div class="stat-number" data-target="20">0</div>
+                        <div class="stat-label">GitHub Repositories</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon"><i class="fas fa-clock"></i></div>
+                        <div class="stat-number" data-target="1000">0</div>
+                        <div class="stat-label">Coding Hours</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section id="about" class="section about-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">// DISCOVER MY JOURNEY</span>
+                    <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-card glass-card">
+                        <div class="card-glow"></div>
+                        <h3 class="about-heading"><i class="fas fa-terminal"></i> Who Am I?</h3>
+                        <p class="about-text">
+                            I'm a Computer Science Engineering student passionate about software development, web technologies, and problem-solving. I enjoy building modern applications using Python, Flask, HTML, CSS, JavaScript, and continuously improving my skills through projects.
+                        </p>
+                        <p class="about-text">
+                            Currently pursuing B.Tech in Computer Science Engineering at <strong>Katihar Engineering College (2024 - 2028)</strong>. Driven by curiosity and dedication to engineering clean, efficient, and scalable digital solutions.
+                        </p>
+
+                        <div class="about-details-grid">
+                            <div class="detail-item">
+                                <span class="detail-label"><i class="fas fa-user-graduate"></i> Degree:</span>
+                                <span class="detail-val">B.Tech in CS Engineering</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label"><i class="fas fa-building"></i> College:</span>
+                                <span class="detail-val">Katihar Engineering College</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label"><i class="fas fa-envelope"></i> Email:</span>
+                                <span class="detail-val">pk6359613@gmail.com</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label"><i class="fas fa-phone"></i> Phone:</span>
+                                <span class="detail-val">+91-8877691623</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label"><i class="fas fa-location-dot"></i> Location:</span>
+                                <span class="detail-val">Lakhisarai, Bihar, India</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label"><i class="fas fa-globe"></i> Status:</span>
+                                <span class="detail-val text-accent">Open to Opportunities</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-highlights">
+                        <div class="highlight-card tilt-card" data-tilt>
+                            <div class="highlight-icon"><i class="fas fa-brain"></i></div>
+                            <h4>Problem Solving</h4>
+                            <p>Strong focus on Data Structures & Algorithms, analytical reasoning, and optimal system design.</p>
+                        </div>
+                        <div class="highlight-card tilt-card" data-tilt>
+                            <div class="highlight-icon"><i class="fas fa-layer-group"></i></div>
+                            <h4>Full Stack Dev</h4>
+                            <p>Building responsive frontend interfaces paired with Python & Flask backend services.</p>
+                        </div>
+                        <div class="highlight-card tilt-card" data-tilt>
+                            <div class="highlight-icon"><i class="fas fa-lightbulb"></i></div>
+                            <h4>Continuous Learning</h4>
+                            <p>Constantly mastering new tools, frameworks, database architectures, and core CS concepts.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SKILLS SECTION -->
+        <section id="skills" class="section skills-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">// TECHNICAL EXPERTISE</span>
+                    <h2 class="section-title">My <span class="gradient-text">Skills</span> & Tools</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <!-- Skill Filter Tabs -->
+                <div class="skills-tabs">
+                    <button class="skill-tab active" data-category="all">All Skills</button>
+                    <button class="skill-tab" data-category="languages">Languages</button>
+                    <button class="skill-tab" data-category="frontend">Frontend</button>
+                    <button class="skill-tab" data-category="backend">Backend & DB</button>
+                    <button class="skill-tab" data-category="tools">Tools</button>
+                    <button class="skill-tab" data-category="learning">CS Fundamentals</button>
+                </div>
+
+                <div class="skills-grid">
+                    <!-- Languages -->
+                    <div class="skill-card glass-card" data-category="languages" data-tilt>
+                        <div class="skill-icon-header">
+                            <i class="fab fa-python skill-main-icon"></i>
+                            <div>
+                                <h4 class="skill-name">Python</h4>
+                                <span class="skill-level">Advanced</span>
+                            </div>
+                        </div>
+                        <div class="skill-bar-outer">
+                            <div class="skill-bar-inner" style="width: 90%;"></div>
+                        </div>
+                        <div class="skill-percentage">90%</div>
+                    </div>
+
+                    <div class="skill-card glass-card" data-category="languages" data-tilt>
+                        <div class="skill-icon-header">
+                            <i class="fas fa-code skill-main-icon"></i>
+                            <div>
+                                <h4 class="skill-name">C Language</h4>
+                                <span class="skill-level">Intermediate</span>
+                            </div>
+                        </div>
+                        <div class="skill-bar-outer">
+                            <div class="skill-bar-inner" style="width: 80%;"></div>
+                        </div>
+                        <div class="skill-percentage">80%</div>
+                    </div>
+
+                    <div class="skill-card glass-card" data-category="languages" data-tilt>
+                        <div class="skill-icon-header">
+                            <i class="fab fa-js-square skill-main-icon"></i>
+                            <div>
+                                <h4 class="skill-name">JavaScript</h4>
+                                <span class="skill-level">Intermediate</span>
+                            </div>
+                        </div>
+                        <div class="skill-bar-outer">
+                            <div class="skill-bar-inner" style="width: 85%;"></div>
+                        </div>
+                        <div class="skill-percentage">85%</div>
+                    </div>
+
+                    <!-- Frontend -->
+                    <div class="skill-card glass-card" data-category="frontend" data-tilt>
+                        <div class="skill-icon-header">
+                            <i class="fab fa-html5 skill-main-icon"></i>
+                            <div>
+                                <h4 class="skill-name">HTML5</h4>
+                                <span class="skill-level">Advanced</span>
+                            </div>
+                        </div>
+                        <div class="skill-bar-outer">
+                            <div class="skill-bar-inner" style="width: 95%;"></div>
+                        </div>
+                        <div class="skill-percentage">95%</div>
+                    </div>
+
+                    <div class="skill-card glass-card" data-category="frontend" data-tilt>
+                        <div class="skill-icon-header">
+                            <i class="fab fa-css3-alt skill-main-icon"></i>
+                            <div>
+                                <h4 class="skill-name">CSS3</h4>
+                                <span class="skill-level">Advanced</span>
+                            </div>
+                        </div>
+                        <div class="skill-bar-outer">
+                            <div class="skill-bar-inner" style="width: 90%;"></div>
+                        </div>
+                        <div class="skill-percentage">90%</div>
+                    </div>
+
+                    <!-- Backend -->
+                    <div class="skill-card glass-card" data-category="backend" data-tilt>
+                        <div class="skill-icon-header">
+                            <i class="fas fa-pepper-hot skill-main-icon"></i>
+                            <div>
+                                <h4 class="skill-name">Flask</h4>
+                                <span class="skill-level">Advanced</span>
+                            </div>
+                        </div>
+                        <div class="skill-bar-outer">
+                            <div class="skill-bar-inner" style="width: 88%;"></div>
+                        </div>
+                        <div class="skill-percentage">88%</div>
+                    </div>
+
+                    <div class="skill-card glass-card" data-category="backend" data-tilt>
+                        <div class="skill-icon-header">
+                            <i class="fas fa-database skill-main-icon"></i>
+                            <div>
+                                <h4 class="skill-name">MySQL</h4>
+                                <span class="skill-level">Intermediate</span>
+                            </div>
+                        </div>
+                        <div class="skill-bar-outer">
+                            <div class="skill-bar-inner" style="width: 75%;"></div>
+                        </div>
+                        <div class="skill-percentage">75%</div>
+                    </div>
+
+                    <!-- Tools -->
+                    <div class="skill-card glass-card" data-category="tools" data-tilt>
+                        <div class="skill-icon-header">
+                            <i class="fab fa-git-alt skill-main-icon"></i>
+                            <div>
+                                <h4 class="skill-name">Git & GitHub</h4>
+                                <span class="skill-level">Advanced</span>
+                            </div>
+                        </div>
+                        <div class="skill-bar-outer">
+                            <div class="skill-bar-inner" style="width: 85%;"></div>
+                        </div>
+                        <div class="skill-percentage">85%</div>
+                    </div>
+
+                    <div class="skill-card glass-card" data-category="tools" data-tilt>
+                        <div class="skill-icon-header">
+                            <i class="fas fa-laptop-code skill-main-icon"></i>
+                            <div>
+                                <h4 class="skill-name">VS Code</h4>
+                                <span class="skill-level">Expert</span>
+                            </div>
+                        </div>
+                        <div class="skill-bar-outer">
+                            <div class="skill-bar-inner" style="width: 95%;"></div>
+                        </div>
+                        <div class="skill-percentage">95%</div>
+                    </div>
+
+                    <!-- CS Fundamentals -->
+                    <div class="skill-card glass-card" data-category="learning" data-tilt>
+                        <div class="skill-icon-header">
+                            <i class="fas fa-sitemap skill-main-icon"></i>
+                            <div>
+                                <h4 class="skill-name">Data Structures</h4>
+                                <span class="skill-level">In-Depth</span>
+                            </div>
+                        </div>
+                        <div class="skill-bar-outer">
+                            <div class="skill-bar-inner" style="width: 82%;"></div>
+                        </div>
+                        <div class="skill-percentage">82%</div>
+                    </div>
+
+                    <div class="skill-card glass-card" data-category="learning" data-tilt>
+                        <div class="skill-icon-header">
+                            <i class="fas fa-microchip skill-main-icon"></i>
+                            <div>
+                                <h4 class="skill-name">Algorithms</h4>
+                                <span class="skill-level">In-Depth</span>
+                            </div>
+                        </div>
+                        <div class="skill-bar-outer">
+                            <div class="skill-bar-inner" style="width: 80%;"></div>
+                        </div>
+                        <div class="skill-percentage">80%</div>
+                    </div>
+
+                    <div class="skill-card glass-card" data-category="learning" data-tilt>
+                        <div class="skill-icon-header">
+                            <i class="fas fa-server skill-main-icon"></i>
+                            <div>
+                                <h4 class="skill-name">DBMS & OS & CN</h4>
+                                <span class="skill-level">Core Engineering</span>
+                            </div>
+                        </div>
+                        <div class="skill-bar-outer">
+                            <div class="skill-bar-inner" style="width: 78%;"></div>
+                        </div>
+                        <div class="skill-percentage">78%</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS SECTION -->
+        <section id="projects" class="section projects-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">// PORTFOLIO SHOWCASE</span>
+                    <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <!-- Project Filters -->
+                <div class="project-filters">
+                    <button class="filter-btn active" data-filter="all">All Projects</button>
+                    <button class="filter-btn" data-filter="flask">Flask Web Apps</button>
+                    <button class="filter-btn" data-filter="frontend">Frontend UI</button>
+                    <button class="filter-btn" data-filter="python">Python Scripts</button>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- Project 1: Smart Study Planner -->
+                    <div class="project-card glass-card" data-category="flask" data-tilt>
+                        <div class="project-featured-badge"><i class="fas fa-star"></i> Featured</div>
+                        <div class="project-img-wrapper">
+                            <img src="assets/images/studyplanner.png" alt="Smart Study Planner" class="project-img">
+                            <div class="project-overlay">
+                                <button class="btn-icon open-project-modal" data-project="0"><i class="fas fa-expand"></i> View Details</button>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <span class="project-category">Flask Web Application</span>
+                            <h3 class="project-title">Smart Study Planner</h3>
+                            <p class="project-desc">
+                                AI-powered study planner that generates personalized study schedules, tracks progress analytics, and manages subject priorities intelligently.
+                            </p>
+                            <div class="project-tech-stack">
+                                <span>Python</span>
+                                <span>Flask</span>
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                            </div>
+                            <div class="project-links">
+                                <button class="btn btn-sm btn-outline open-project-modal" data-project="0">
+                                    <i class="fas fa-circle-info"></i> Project Details
+                                </button>
+                                <a href="https://github.com/Er-Princegit" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">
+                                    <i class="fab fa-github"></i> Code
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2: Food Delivery Website -->
+                    <div class="project-card glass-card" data-category="frontend" data-tilt>
+                        <div class="project-img-wrapper">
+                            <img src="assets/images/food.png" alt="Food Delivery Website" class="project-img">
+                            <div class="project-overlay">
+                                <button class="btn-icon open-project-modal" data-project="1"><i class="fas fa-expand"></i> View Details</button>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <span class="project-category">Frontend Development</span>
+                            <h3 class="project-title">Food Delivery Website</h3>
+                            <p class="project-desc">
+                                Responsive food ordering website with modern UI, interactive item cart, dish categories filter, and smooth user checkout experience.
+                            </p>
+                            <div class="project-tech-stack">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                            </div>
+                            <div class="project-links">
+                                <button class="btn btn-sm btn-outline open-project-modal" data-project="1">
+                                    <i class="fas fa-circle-info"></i> Project Details
+                                </button>
+                                <a href="https://github.com/Er-Princegit" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">
+                                    <i class="fab fa-github"></i> Code
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3: Rock Paper Scissors -->
+                    <div class="project-card glass-card" data-category="python" data-tilt>
+                        <div class="project-img-wrapper">
+                            <img src="assets/images/rps.png" alt="Rock Paper Scissors" class="project-img">
+                            <div class="project-overlay">
+                                <button class="btn-icon open-project-modal" data-project="2"><i class="fas fa-expand"></i> View Details</button>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <span class="project-category">Python Project</span>
+                            <h3 class="project-title">Rock Paper Scissors Game</h3>
+                            <p class="project-desc">
+                                Interactive command-line and graphic simulation game built with Python featuring score counter, random AI choices, and victory tracking.
+                            </p>
+                            <div class="project-tech-stack">
+                                <span>Python</span>
+                                <span>CLI / GUI</span>
+                            </div>
+                            <div class="project-links">
+                                <button class="btn btn-sm btn-outline open-project-modal" data-project="2">
+                                    <i class="fas fa-circle-info"></i> Project Details
+                                </button>
+                                <a href="https://github.com/Er-Princegit" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">
+                                    <i class="fab fa-github"></i> Code
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- EDUCATION SECTION -->
+        <section id="education" class="section education-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">// ACADEMIC JOURNEY</span>
+                    <h2 class="section-title">Education & <span class="gradient-text">Qualifications</span></h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="timeline">
+                    <!-- Timeline Item 1 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"><i class="fas fa-graduation-cap"></i></div>
+                        <div class="timeline-content glass-card tilt-card" data-tilt>
+                            <span class="timeline-date"><i class="far fa-calendar-alt"></i> 2024 - 2028 (Pursuing)</span>
+                            <h3 class="timeline-degree">B.Tech in Computer Science Engineering</h3>
+                            <h4 class="timeline-institution"><i class="fas fa-university"></i> Katihar Engineering College</h4>
+                            <p class="timeline-desc">
+                                Deep-diving into Data Structures & Algorithms, Web Engineering, Database Management Systems, Computer Networks, and Python full-stack application development.
+                            </p>
+                            <div class="timeline-tags">
+                                <span>CS Engineering</span>
+                                <span>Full Stack</span>
+                                <span>Algorithms</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 2 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"><i class="fas fa-school"></i></div>
+                        <div class="timeline-content glass-card tilt-card" data-tilt>
+                            <span class="timeline-date"><i class="far fa-calendar-alt"></i> 2022 - 2024</span>
+                            <h3 class="timeline-degree">Intermediate (Science)</h3>
+                            <h4 class="timeline-institution"><i class="fas fa-building-columns"></i> +2 High School, Jaitpur</h4>
+                            <p class="timeline-desc">
+                                Completed Senior Secondary education focusing on Physics, Chemistry, and Mathematics (PCM) with strong analytical and problem-solving foundation.
+                            </p>
+                            <div class="timeline-tags">
+                                <span>PCM Science</span>
+                                <span>Mathematics</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 3 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"><i class="fas fa-award"></i></div>
+                        <div class="timeline-content glass-card tilt-card" data-tilt>
+                            <span class="timeline-date"><i class="far fa-calendar-alt"></i> Completed in 2022</span>
+                            <h3 class="timeline-degree">Matriculation</h3>
+                            <h4 class="timeline-institution"><i class="fas fa-school"></i> DAV Public School, Lakhisarai</h4>
+                            <p class="timeline-desc">
+                                Secondary school education with distinction in Science, Mathematics, and Computer Fundamentals.
+                            </p>
+                            <div class="timeline-tags">
+                                <span>Secondary School</span>
+                                <span>Foundation</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CERTIFICATES & CREDENTIALS SECTION -->
+        <section id="certificates" class="section cert-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">// CONTINUOUS LEARNING</span>
+                    <h2 class="section-title">Certificates & <span class="gradient-text">Badges</span></h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="cert-grid">
+                    <div class="cert-card glass-card tilt-card" data-tilt>
+                        <div class="cert-badge-icon"><i class="fab fa-python"></i></div>
+                        <h3>Python Development Mastery</h3>
+                        <p class="cert-issuer">Issued by Online Tech Platform</p>
+                        <p class="cert-desc">Covered OOP in Python, file handling, modules, data structures, and script automation.</p>
+                        <span class="cert-status"><i class="fas fa-check-circle"></i> Verified</span>
+                    </div>
+
+                    <div class="cert-card glass-card tilt-card" data-tilt>
+                        <div class="cert-badge-icon"><i class="fas fa-code"></i></div>
+                        <h3>Full Stack Web Development</h3>
+                        <p class="cert-issuer">Self-Driven Projects & Courses</p>
+                        <p class="cert-desc">Responsive Web Design, HTML5, CSS3 Grid/Flexbox, JavaScript ES6+, and Flask Backend integration.</p>
+                        <span class="cert-status"><i class="fas fa-check-circle"></i> Verified</span>
+                    </div>
+
+                    <div class="cert-card glass-card tilt-card" data-tilt>
+                        <div class="cert-badge-icon"><i class="fas fa-sitemap"></i></div>
+                        <h3>Data Structures & Algorithms</h3>
+                        <p class="cert-issuer">KEC Academic & Practical Track</p>
+                        <p class="cert-desc">Arrays, Linked Lists, Trees, Stacks, Queues, Searching/Sorting algorithms and complexity analysis.</p>
+                        <span class="cert-status"><i class="fas fa-check-circle"></i> Verified</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section id="contact" class="section contact-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">// GET IN TOUCH</span>
+                    <h2 class="section-title">Contact <span class="gradient-text">Me</span></h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="contact-info-cards">
+                        <div class="contact-card glass-card">
+                            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                            <div class="contact-details">
+                                <h4>Email Me</h4>
+                                <a href="mailto:pk6359613@gmail.com" class="contact-link">pk6359613@gmail.com</a>
+                            </div>
+                            <button class="copy-btn" data-copy="pk6359613@gmail.com" title="Copy Email">
+                                <i class="far fa-copy"></i>
+                            </button>
+                        </div>
+
+                        <div class="contact-card glass-card">
+                            <div class="contact-icon"><i class="fas fa-phone"></i></div>
+                            <div class="contact-details">
+                                <h4>Call Me</h4>
+                                <a href="tel:+918877691623" class="contact-link">+91-8877691623</a>
+                            </div>
+                            <button class="copy-btn" data-copy="+918877691623" title="Copy Phone Number">
+                                <i class="far fa-copy"></i>
+                            </button>
+                        </div>
+
+                        <div class="contact-card glass-card">
+                            <div class="contact-icon"><i class="fas fa-location-dot"></i></div>
+                            <div class="contact-details">
+                                <h4>Location</h4>
+                                <p class="contact-text">Lakhisarai, Bihar, India</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-socials-card glass-card">
+                            <h4>Connect On Social Media</h4>
+                            <div class="social-links">
+                                <a href="https://github.com/Er-Princegit" target="_blank" rel="noopener noreferrer" class="social-icon" title="GitHub">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                                <a href="mailto:pk6359613@gmail.com" class="social-icon" title="Email">
+                                    <i class="fas fa-envelope"></i>
+                                </a>
+                                <a href="tel:+918877691623" class="social-icon" title="Phone">
+                                    <i class="fas fa-phone"></i>
+                                </a>
+                                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-icon" title="LinkedIn">
+                                    <i class="fab fa-linkedin-in"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="contact-form-container glass-card">
+                        <form id="contact-form" class="contact-form">
+                            <h3 class="form-title"><i class="fas fa-paper-plane"></i> Send Me a Message</h3>
+                            
+                            <div class="form-group">
+                                <label for="name">Your Name</label>
+                                <div class="input-wrapper">
+                                    <i class="fas fa-user input-icon"></i>
+                                    <input type="text" id="name" name="name" placeholder="John Doe" required>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Your Email</label>
+                                <div class="input-wrapper">
+                                    <i class="fas fa-envelope input-icon"></i>
+                                    <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="subject">Subject</label>
+                                <div class="input-wrapper">
+                                    <i class="fas fa-tag input-icon"></i>
+                                    <input type="text" id="subject" name="subject" placeholder="Project Inquiry / Internship" required>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <div class="input-wrapper">
+                                    <i class="fas fa-comment-alt input-icon textarea-icon"></i>
+                                    <textarea id="message" name="message" rows="5" placeholder="Hi Prince, I'd like to talk about..." required></textarea>
+                                </div>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-block" id="form-submit-btn">
+                                <span><i class="fas fa-paper-plane"></i> Send Message</span>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#hero" class="footer-logo">&lt;Prince.Kumar /&gt;</a>
+                <p>Computer Science Engineer & Full Stack Developer</p>
+            </div>
+            
+            <div class="footer-copy">
+                Designed & Developed by <span class="gradient-text">Prince Kumar</span> &copy; 2026. All Rights Reserved.
+            </div>
+
+            <div class="footer-socials">
+                <a href="https://github.com/Er-Princegit" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i></a>
+                <a href="mailto:pk6359613@gmail.com"><i class="fas fa-envelope"></i></a>
+                <a href="tel:+918877691623"><i class="fas fa-phone"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- PROJECT MODAL -->
+    <div class="modal" id="project-modal">
+        <div class="modal-backdrop"></div>
+        <div class="modal-content glass-card">
+            <button class="modal-close" id="modal-close"><i class="fas fa-times"></i></button>
+            <div class="modal-body" id="modal-body-content">
+                <!-- Dynamically Populated -->
+            </div>
+        </div>
+    </div>
+
+    <!-- RESUME MODAL -->
+    <div class="modal" id="resume-modal">
+        <div class="modal-backdrop"></div>
+        <div class="modal-content glass-card resume-modal-content">
+            <button class="modal-close" id="resume-modal-close"><i class="fas fa-times"></i></button>
+            
+            <div class="resume-header">
+                <div>
+                    <h2>Prince Kumar</h2>
+                    <p class="text-accent">Computer Science Engineering Student</p>
+                </div>
+                <div class="resume-actions">
+                    <button class="btn btn-sm btn-primary" id="download-resume-file">
+                        <i class="fas fa-download"></i> Save / Print PDF
+                    </button>
+                </div>
+            </div>
+
+            <div class="resume-body" id="printable-resume">
+                <div class="resume-contact-bar">
+                    <span><i class="fas fa-envelope"></i> pk6359613@gmail.com</span> | 
+                    <span><i class="fas fa-phone"></i> +91-8877691623</span> | 
+                    <span><i class="fas fa-location-dot"></i> Lakhisarai, Bihar</span> | 
+                    <span><i class="fab fa-github"></i> github.com/Er-Princegit</span>
+                </div>
+
+                <div class="resume-section">
+                    <h3>Summary</h3>
+                    <p>Computer Science Engineering student at Katihar Engineering College (2024-2028). Passionate about Python, Flask web development, full stack engineering, data structures, algorithms, and solving real-world software problems.</p>
+                </div>
+
+                <div class="resume-section">
+                    <h3>Education</h3>
+                    <div class="resume-item">
+                        <div class="resume-item-title">
+                            <strong>B.Tech in Computer Science Engineering</strong> — Katihar Engineering College
+                        </div>
+                        <div class="resume-item-date">2024 - 2028 (Pursuing)</div>
+                    </div>
+                    <div class="resume-item">
+                        <div class="resume-item-title">
+                            <strong>Intermediate (Science)</strong> — +2 High School, Jaitpur
+                        </div>
+                        <div class="resume-item-date">2022 - 2024</div>
+                    </div>
+                    <div class="resume-item">
+                        <div class="resume-item-title">
+                            <strong>Matriculation</strong> — DAV Public School, Lakhisarai
+                        </div>
+                        <div class="resume-item-date">Completed in 2022</div>
+                    </div>
+                </div>
+
+                <div class="resume-section">
+                    <h3>Skills & Core Competencies</h3>
+                    <p><strong>Languages:</strong> Python, C, JavaScript</p>
+                    <p><strong>Frontend:</strong> HTML5, CSS3, JavaScript</p>
+                    <p><strong>Backend & Database:</strong> Flask, Python, MySQL</p>
+                    <p><strong>Tools & Systems:</strong> Git, GitHub, VS Code, Linux/Unix</p>
+                    <p><strong>CS Concepts:</strong> Data Structures, Algorithms, DBMS, Operating Systems, Computer Networks</p>
+                </div>
+
+                <div class="resume-section">
+                    <h3>Key Projects</h3>
+                    <div class="resume-item">
+                        <div class="resume-item-title"><strong>Smart Study Planner (Flask Web App)</strong></div>
+                        <p>AI-powered study planner built with Python & Flask to dynamically structure study schedules and track progress.</p>
+                    </div>
+                    <div class="resume-item">
+                        <div class="resume-item-title"><strong>Food Delivery Website (Frontend)</strong></div>
+                        <p>Interactive food ordering interface with menu cards, category filters, and shopping cart logic.</p>
+                    </div>
+                    <div class="resume-item">
+                        <div class="resume-item-title"><strong>Rock Paper Scissors (Python Game)</strong></div>
+                        <p>Interactive game developed using Python with score counters and randomized AI bot opponents.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Notification Toast -->
+    <div class="toast-container" id="toast-container"></div>
+
+    <!-- JS Script -->
+    <script src="script.js"></script>
+</body>
+</html>
